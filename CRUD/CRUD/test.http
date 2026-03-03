@@ -1,0 +1,28 @@
+### Create a new User
+POST http://localhost:8080/students
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "domain": "cse"
+}
+
+### Read (Get all Users)
+GET http://localhost:8080/students
+Accept: application/json
+
+### Read (Get User by ID)
+GET http://localhost:8080/students/1
+Accept: application/json
+
+### Update User by ID
+PUT http://localhost:8080/students/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Alice Updated"
+}
+
+### Delete User by ID
+DELETE http://localhost:8080/users/1
